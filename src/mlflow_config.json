@@ -1,0 +1,13 @@
+{
+  "tracking_uri": "sqlite:////absolute/path/to/mlflow_data/db_mlflow/mlflow.db",
+  "artifact_dir": "/absolute/path/to/mlflow_data/artifacts",
+  "experiment_name": "your-experiment-name",
+  "run_name": "your-run-name",
+  "experiment_tags": {
+    "framework": "pytorch",
+    "project": "your-project"
+  },
+  "run_tags": {
+    "model_type": "YourModelType"
+  }
+}
